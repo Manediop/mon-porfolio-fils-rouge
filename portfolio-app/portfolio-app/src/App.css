@@ -1,0 +1,88 @@
+/* ===== APP LAYOUT ===== */
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* ── Header ── */
+.app-header {
+  position: relative;
+  background: linear-gradient(135deg, #0d0d1a 0%, #1a1a35 50%, #0d1a2a 100%);
+  border-bottom: 1px solid var(--border);
+  padding: 2.5rem 3rem;
+  overflow: hidden;
+}
+
+.header-inner {
+  position: relative;
+  z-index: 1;
+}
+
+.logo {
+  font-family: var(--font-title);
+  font-size: 2.4rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.logo-bracket {
+  color: var(--accent);
+  font-size: 2.8rem;
+  line-height: 1;
+}
+
+.logo-text {
+  background: linear-gradient(90deg, #fff 0%, #a8a8ff 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.header-sub {
+  color: var(--text3);
+  font-size: 0.85rem;
+  font-family: var(--font-mono);
+  margin-top: 6px;
+  letter-spacing: 0.05em;
+}
+
+.header-decoration {
+  position: absolute;
+  top: -60px;
+  right: -60px;
+  width: 280px;
+  height: 280px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(108,99,255,0.15) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+/* ── Main ── */
+.app-main {
+  flex: 1;
+  padding: 2.5rem 3rem;
+  max-width: 1400px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+/* ── Footer ── */
+.app-footer {
+  text-align: center;
+  padding: 1.5rem;
+  color: var(--text3);
+  font-size: 0.78rem;
+  font-family: var(--font-mono);
+  border-top: 1px solid var(--border);
+  background: var(--bg2);
+}
+
+@media (max-width: 768px) {
+  .app-header { padding: 1.5rem; }
+  .app-main { padding: 1.5rem; }
+  .logo { font-size: 1.8rem; }
+}

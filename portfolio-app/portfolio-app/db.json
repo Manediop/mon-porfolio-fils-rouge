@@ -1,0 +1,31 @@
+{
+  "projets": [
+    {
+      "id": 1,
+      "titre": "Application E-Commerce",
+      "description": "Plateforme complète de vente en ligne avec panier, paiement Stripe et tableau de bord admin. Stack : React, Node.js, MongoDB.",
+      "image": "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=600&q=80",
+      "technologie": "React / Node.js",
+      "annee": "2024",
+      "lien": "https://example.com/ecommerce"
+    },
+    {
+      "id": 2,
+      "titre": "Dashboard Analytics",
+      "description": "Tableau de bord interactif de visualisation de données temps réel avec graphiques D3.js et export PDF.",
+      "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80",
+      "technologie": "Vue.js / D3.js",
+      "annee": "2024",
+      "lien": "https://example.com/dashboard"
+    },
+    {
+      "id": 3,
+      "titre": "App Mobile Fitness",
+      "description": "Application de suivi d'entraînement avec plans personnalisés, timer HIIT et statistiques de progression.",
+      "image": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=600&q=80",
+      "technologie": "React Native",
+      "annee": "2023",
+      "lien": "https://example.com/fitness"
+    }
+  ]
+}
